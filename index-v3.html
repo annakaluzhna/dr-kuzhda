@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ортопед-травматолог, хірург у Львові, Судовій Вишні та Яворові — Кужда Юрій Тимофійович</title>
+  <meta name="description" content="Артроскопія колінного та плечового суглобів, лікування меніска і зв'язок, ендопротезування. Прийом у Львові, Судовій Вишні та Яворові. Запис за телефоном.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Кужда Юрій Тимофійович — ортопед-травматолог, Львів, Судова Вишня, Яворів">
+  <meta property="og:description" content="Малоінвазивна артроскопія суглобів без тривалої госпіталізації.">
+  <meta property="og:locale" content="uk_UA">
+  <meta name="theme-color" content="#0F766E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { brand: '#0F766E', brand2: '#0D9488', ink: '#132A24', mint: '#F4F9F7', cta: '#D97706', cta2: '#B45309' },
+        fontFamily: { head: ['Manrope', 'sans-serif'], body: ['Inter', 'sans-serif'] }
+      } }
+    };
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["Physician", "MedicalClinic"],
+    "name": "Кужда Юрій Тимофійович — ортопед-травматолог",
+    "medicalSpecialty": ["Orthopedic", "Surgical"],
+    "description": "Артроскопія колінного, плечового та гомілковостопного суглобів, спортивна травма, ендопротезування.",
+    "telephone": "+380000000000",
+    "areaServed": [
+      { "@type": "City", "name": "Львів" },
+      { "@type": "City", "name": "Судова Вишня" },
+      { "@type": "City", "name": "Яворів" }
+    ],
+    "address": [
+      { "@type": "PostalAddress", "addressLocality": "Львів", "addressCountry": "UA" },
+      { "@type": "PostalAddress", "addressLocality": "Судова Вишня", "addressCountry": "UA" },
+      { "@type": "PostalAddress", "addressLocality": "Яворів", "addressCountry": "UA" }
+    ]
+  }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+    body { font-family: Inter, sans-serif; color: #132A24; }
+    h1, h2, h3, .fh { font-family: Manrope, sans-serif; }
+    :focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
+    .noscroll { scrollbar-width: none; }
+    .noscroll::-webkit-scrollbar { display: none; }
+
+    /* ---------- Кнопки ---------- */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px;
+           padding: .75rem 1.4rem; border-radius: .875rem; font-weight: 700; transition: all .3s; }
+    .cta   { background: #D97706; color: #fff; box-shadow: 0 6px 16px -6px rgba(217, 119, 6, .6); }
+    .cta:hover { background: #B45309; transform: translateY(-2px); }
+    .ghost { border: 2px solid #0F766E; color: #0F766E; background: #fff; }
+    .ghost:hover { background: #0F766E; color: #fff; }
+    .light { background: #fff; color: #0F766E; }
+    .light:hover { background: #E6F4F0; transform: translateY(-2px); }
+
+    /* ---------- Таби, картки ---------- */
+    .tab { padding: .6rem 1.1rem; border-radius: 9999px; border: 1px solid #cfe3dd; background: #fff;
+           font-weight: 600; font-size: .9rem; min-height: 44px; transition: all .3s; }
+    .tab:hover { border-color: #0F766E; }
+    .tab[aria-selected=true] { background: #0F766E; color: #fff; border-color: #0F766E; box-shadow: 0 6px 14px -6px rgba(15, 118, 110, .6); }
+
+    .card { background: #fff; border: 1px solid #dcebe6; border-radius: 1.25rem;
+            box-shadow: 0 1px 2px rgba(19, 42, 36, .05), 0 4px 12px -4px rgba(19, 42, 36, .06); transition: all .3s; }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -16px rgba(15, 118, 110, .35); }
+    .glass { background: rgba(255, 255, 255, .75); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, .8); }
+    .mapbg { background-color: #E6F4F0;
+             background-image: linear-gradient(#cfe3dd 1px, transparent 1px), linear-gradient(90deg, #cfe3dd 1px, transparent 1px);
+             background-size: 28px 28px; }
+
+    /* ---------- Картки напрямків ---------- */
+    .dir { position: relative; overflow: hidden; display: flex; flex-direction: column; background: #fff;
+           border: 1px solid #dcebe6; border-radius: 1.5rem; padding: 1.5rem; transition: all .3s;
+           box-shadow: 0 1px 2px rgba(19, 42, 36, .05), 0 8px 20px -12px rgba(19, 42, 36, .12); }
+    .dir::before { content: ""; position: absolute; left: 0; top: 0; height: 4px; width: 0;
+                   background: linear-gradient(90deg, #0F766E, #34d399); transition: width .4s; }
+    .dir:hover { transform: translateY(-4px); border-color: #99d5c9; box-shadow: 0 24px 48px -20px rgba(15, 118, 110, .4); }
+    .dir:hover::before { width: 100%; }
+    .dir:hover .dir-tile { transform: rotate(-6deg) scale(1.06); }
+    .dir-tile { transition: transform .3s; }
+
+    /* ---------- Hero-анімації ---------- */
+    @keyframes floaty  { 0%, 100% { transform: translate3d(0, 0, 0); } 50% { transform: translate3d(24px, -28px, 0); } }
+    @keyframes ring    { 0% { transform: scale(.9); opacity: .55; } 100% { transform: scale(1.4); opacity: 0; } }
+    @keyframes shimmer { to { background-position: 200% center; } }
+    @keyframes pulse   { from { stroke-dashoffset: .18; } to { stroke-dashoffset: -1; } }
+    @keyframes bob     { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .blob { animation: floaty 9s ease-in-out infinite; }
+    .blob.b2 { animation-duration: 12s; animation-direction: reverse; }
+    .ring { position: absolute; inset: 0; border-radius: 2rem; border: 2px solid #0D9488; animation: ring 4s ease-out infinite; }
+    .ring:nth-child(2) { animation-delay: 1.3s; }
+    .ring:nth-child(3) { animation-delay: 2.6s; }
+    .shine { background: linear-gradient(90deg, #0F766E, #34d399, #0F766E); background-size: 200% auto;
+             -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 5s linear infinite; }
+    .portrait { animation: bob 6s ease-in-out infinite; }
+    .ecg-run { stroke-dasharray: .18 1.2; animation: pulse 3.5s linear infinite; }
+
+    /* ---------- Сертифікати ---------- */
+    .doc { width: 100%; height: 100%; display: grid; place-items: center; text-align: center; padding: 1.25rem;
+           background: linear-gradient(160deg, #fff, #E6F4F0); border: 2px solid #cfe3dd; border-radius: .75rem;
+           box-shadow: inset 0 0 0 6px #fff, inset 0 0 0 7px #0D9488; }
+    @keyframes pop { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: scale(1); } }
+    .pop { animation: pop .35s ease-out; }
+    dialog.lb { max-width: none; max-height: none; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(8, 24, 20, .92); backdrop-filter: blur(6px); }
+    dialog.lb::backdrop { background: transparent; }
+
+    /* ---------- FAQ ---------- */
+    details summary { cursor: pointer; min-height: 52px; display: flex; align-items: center; font-weight: 600; list-style: none; }
+    details summary::after { content: "+"; margin-left: auto; color: #0F766E; font-size: 1.5rem; }
+    details[open] summary::after { content: "–"; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+
+<body class="bg-white font-body antialiased">
+
+  <!-- ===================== ШАПКА ===================== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-[#e3efeb]">
+    <div class="max-w-7xl mx-auto px-4 h-16 flex items-center gap-4">
+
+      <a href="#top" class="leading-tight shrink-0">
+        <span class="fh font-extrabold text-brand block text-[15px] sm:text-base">Кужда Юрій Тимофійович</span>
+        <span class="text-xs text-ink/70">Ортопед-травматолог, хірург</span>
+      </a>
+
+      <!-- Меню: тільки від 1280px, нижче — бургер -->
+      <nav class="hidden xl:flex flex-1 justify-center gap-6 text-sm font-medium" aria-label="Головна навігація">
+        <a class="hover:text-brand transition-colors" href="#directions">Напрямки</a>
+        <a class="hover:text-brand transition-colors" href="#about">Про лікаря</a>
+        <a class="hover:text-brand transition-colors" href="#steps">Етапи лікування</a>
+        <a class="hover:text-brand transition-colors" href="#services">Послуги</a>
+        <a class="hover:text-brand transition-colors" href="#faq">Часті запитання</a>
+        <a class="hover:text-brand transition-colors" href="#locations">Локації та контакти</a>
+      </nav>
+
+      <div class="ml-auto xl:ml-0 flex items-center gap-2 sm:gap-3">
+        <a href="tel:+380000000000" class="hidden sm:block font-bold whitespace-nowrap hover:text-brand transition-colors">+38 (0XX) XXX-XX-XX</a>
+        <a href="tel:+380000000000" aria-label="Зателефонувати" class="sm:hidden grid place-items-center w-11 h-11 rounded-full bg-brand text-white">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        </a>
+        <a href="https://wa.me/380000000000" target="_blank" rel="noopener" aria-label="WhatsApp" class="hidden sm:grid place-items-center w-10 h-10 rounded-full bg-mint text-brand hover:bg-brand hover:text-white transition-all duration-300">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.500a8.500 8.500 0 0 1-12.600 7.400L3 20l1.200-4.200A8.500 8.500 0 1 1 20 11.500z"/><path d="M9 8.500c.3 2 2.500 4.200 4.500 4.500l1.200-1.200-1.800-1-.8.6c-.8-.4-1.600-1.200-2-2l.6-.8-1-1.800z"/></svg>
+        </a>
+        <a href="viber://chat?number=%2B380000000000" aria-label="Viber" class="hidden sm:grid place-items-center w-10 h-10 rounded-full bg-mint text-brand font-extrabold hover:bg-brand hover:text-white transition-all duration-300">V</a>
+        <button id="burger" class="xl:hidden w-11 h-11 grid place-items-center" aria-label="Меню" aria-expanded="false" aria-controls="mnav">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0F766E" stroke-width="2.400" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mnav" class="hidden xl:hidden border-t border-[#e3efeb] px-4 pb-4 bg-white" aria-label="Мобільна навігація">
+      <div class="grid gap-1 py-2 font-semibold">
+        <a class="py-3" href="#directions">Напрямки</a>
+        <a class="py-3" href="#about">Про лікаря</a>
+        <a class="py-3" href="#steps">Етапи лікування</a>
+        <a class="py-3" href="#services">Послуги</a>
+        <a class="py-3" href="#faq">Часті запитання</a>
+        <a class="py-3" href="#locations">Локації та контакти</a>
+        <a class="py-3 text-brand" href="tel:+380000000000">+38 (0XX) XXX-XX-XX</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="relative overflow-hidden bg-gradient-to-b from-mint via-white to-white">
+      <!-- Анімований фон -->
+      <div class="blob absolute -top-24 -right-24 w-[30rem] h-[30rem] rounded-full bg-brand2/20 blur-3xl" aria-hidden="true"></div>
+      <div class="blob b2 absolute top-1/2 -left-28 w-96 h-96 rounded-full bg-emerald-300/30 blur-3xl" aria-hidden="true"></div>
+      <svg class="absolute bottom-6 left-0 w-full h-24 opacity-70" viewBox="0 0 1200 120" preserveAspectRatio="none" fill="none" aria-hidden="true">
+        <path d="M0 60H420l20-8 20 8h60l14 10 22-60 22 85 14-35h128l24-14 24 14H1200" stroke="#0D9488" stroke-opacity=".18" stroke-width="2" vector-effect="non-scaling-stroke"/>
+        <path class="ecg-run" pathLength="1" d="M0 60H420l20-8 20 8h60l14 10 22-60 22 85 14-35h128l24-14 24 14H1200" stroke="#0D9488" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+      </svg>
+
+      <div class="relative max-w-6xl mx-auto px-4 py-12 lg:py-20 grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+            Ортопед-травматолог, хірург у Львові, Судовій Вишні та Яворові — <span class="shine">Кужда Юрій Тимофійович</span>
+          </h1>
+          <p class="mt-5 text-lg text-ink/80 max-w-xl">
+            Малоінвазивна артроскопія при розривах меніска та зв'язок, травмах і зношенні суглобів.
+            Через проколи по 5–8 мм, без великих розрізів і довгої госпіталізації.
+          </p>
+
+          <ul class="mt-5 flex flex-wrap gap-2 text-sm font-semibold text-brand" aria-label="Міста прийому">
+            <li class="glass rounded-full px-3 py-1.5">Львів</li>
+            <li class="glass rounded-full px-3 py-1.5">Судова Вишня</li>
+            <li class="glass rounded-full px-3 py-1.5">Яворів</li>
+          </ul>
+
+          <ul class="mt-6 grid grid-cols-3 gap-3 max-w-xl">
+            <li class="card p-3"><b class="fh text-2xl text-brand block">[XX] р.</b><span class="text-sm">практики хірургом</span></li>
+            <li class="card p-3"><b class="fh text-2xl text-brand block">[X 000]+</b><span class="text-sm">артроскопій проведено</span></li>
+            <li class="card p-3"><b class="fh text-2xl text-brand block">1–2 дні</b><span class="text-sm">у стаціонарі</span></li>
+          </ul>
+
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a class="btn cta" href="tel:+380000000000">Зателефонувати</a>
+            <a class="btn ghost" href="https://wa.me/380000000000" target="_blank" rel="noopener">Консультація у WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Портрет: пульсуючі кільця + плавне «ширяння» -->
+        <figure class="relative mx-auto w-full max-w-sm">
+          <div class="ring" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div><div class="ring" aria-hidden="true"></div>
+          <div class="portrait relative">
+            <div class="absolute inset-0 translate-x-4 translate-y-4 rounded-[2rem] bg-gradient-to-br from-brand2/30 to-emerald-200/40" aria-hidden="true"></div>
+            <!-- Замініть блок нижче на <img src="doctor.jpg" alt="Кужда Юрій Тимофійович" class="relative aspect-[4/5] w-full rounded-[2rem] object-cover shadow-2xl"> -->
+            <div class="relative aspect-[4/5] rounded-[2rem] bg-gradient-to-br from-brand to-brand2 grid place-items-center text-white/80 shadow-2xl">
+              <svg width="96" height="96" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7"/></svg>
+            </div>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== НАПРЯМКИ ===================== -->
+    <section id="directions" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Спеціалізація та напрямки лікування</h2>
+        <p class="mt-2 text-ink/70 max-w-2xl">Оберіть суглоб або тип проблеми. Терміни в картках орієнтовні й уточнюються після огляду.</p>
+        <div id="dirTabs" role="tablist" class="mt-6 flex flex-wrap gap-2" aria-label="Фільтр напрямків"></div>
+        <div id="dirGrid" class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ПОРІВНЯННЯ ===================== -->
+    <section id="compare" class="py-16 bg-gradient-to-b from-mint to-white">
+      <div class="max-w-5xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Чому обирають малоінвазивну артроскопію</h2>
+        <p class="mt-2 text-ink/70 max-w-2xl">Типові показники. Конкретні терміни залежать від суглоба, діагнозу й вашого стану.</p>
+        <div class="mt-10 grid md:grid-cols-2 gap-6">
+          <article class="card p-6 border-2 !border-brand relative">
+            <span class="absolute -top-3 left-6 rounded-full bg-brand text-white text-xs font-semibold px-3 py-1">Артроскопія</span>
+            <h3 class="mt-2 text-xl font-extrabold text-brand">Проколи 5–8 мм</h3>
+            <dl id="cmpA" class="mt-4 divide-y divide-[#e3efeb]"></dl>
+          </article>
+          <article class="card p-6">
+            <span class="absolute -top-3 left-6 rounded-full bg-slate-200 text-slate-700 text-xs font-semibold px-3 py-1">Класика</span>
+            <h3 class="mt-2 text-xl font-extrabold text-ink/70">Традиційна відкрита операція</h3>
+            <dl id="cmpB" class="mt-4 divide-y divide-[#e3efeb]"></dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ПРО ЛІКАРЯ + СВАЙПЕР ===================== -->
+    <section id="about" class="py-16">
+      <div class="max-w-6xl mx-auto px-4 grid lg:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-3xl font-extrabold">Про лікаря та кваліфікація</h2>
+          <ul class="mt-5 space-y-3 text-ink/85">
+            <li><b>Освіта:</b> [Львівський національний медичний університет імені Данила Галицького, рік]</li>
+            <li><b>Інтернатура:</b> [ортопедія і травматологія, база, рік]</li>
+            <li><b>Артроскопія та спортивна травма:</b> [навчання й стажування в Україні та за кордоном]</li>
+            <li><b>Асоціації:</b> [Українська асоціація ортопедів-травматологів, інші]</li>
+            <li><b>Категорія:</b> [Категорія] · <b>Стаж:</b> [XX років]</li>
+          </ul>
+        </div>
+        <div>
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-lg">Дипломи та сертифікати</h3>
+            <div class="flex gap-2">
+              <button type="button" id="docPrev" class="w-10 h-10 rounded-full border border-[#cfe3dd] text-brand hover:bg-brand hover:text-white transition-all" aria-label="Попередній">‹</button>
+              <button type="button" id="docNext" class="w-10 h-10 rounded-full border border-[#cfe3dd] text-brand hover:bg-brand hover:text-white transition-all" aria-label="Наступний">›</button>
+            </div>
+          </div>
+          <div id="docTrack" class="noscroll mt-4 flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-3"></div>
+          <p class="text-xs text-ink/60">Гортається автоматично й зупиняється при наведенні. Натисніть, щоб відкрити на весь екран.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ПІДГОТОВКА ДО ПРИЙОМУ ===================== -->
+    <section id="prep" class="py-16 bg-mint">
+      <div class="max-w-4xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Підготовка до прийому</h2>
+        <p class="mt-2 text-ink/70">Оберіть свою ситуацію, і ми покажемо, що взяти з собою.</p>
+        <div id="prepTabs" role="tablist" class="mt-6 grid sm:grid-cols-2 gap-2"></div>
+        <div id="prepOut" class="card mt-5 p-6 hover:!translate-y-0" aria-live="polite"><p class="text-ink/70">Оберіть ситуацію вище.</p></div>
+      </div>
+    </section>
+
+    <!-- ===================== ЕТАПИ ===================== -->
+    <section id="steps" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Етапи лікування</h2>
+        <ol class="mt-8 grid md:grid-cols-4 gap-5">
+          <li class="card p-5"><b class="fh text-brand text-lg">1. Консультація</b><p class="mt-2 text-sm">Огляд, аналіз МРТ і рентгену, діагноз. Якщо операція не потрібна, одразу складаємо план консервативного лікування.</p></li>
+          <li class="card p-5"><b class="fh text-brand text-lg">2. Підготовка</b><p class="mt-2 text-sm">Аналізи, огляд анестезіолога, узгодження дати й типу втручання.</p></li>
+          <li class="card p-5"><b class="fh text-brand text-lg">3. Операція</b><p class="mt-2 text-sm">Артроскопія через проколи, зазвичай 30–90 хвилин. Ви отримуєте виписку з описом операції.</p></li>
+          <li class="card p-5"><b class="fh text-brand text-lg">4. Відновлення</b><p class="mt-2 text-sm">Індивідуальний протокол реабілітації й контрольні огляди в зручному для вас місті.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== ВІДГУКИ ===================== -->
+    <section id="reviews" class="py-16 bg-gradient-to-b from-mint to-white">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Відгуки пацієнтів</h2>
+        <p class="mt-2 text-ink/70">[Замініть на реальні відгуки, опубліковані зі згоди пацієнтів.]</p>
+        <div id="reviewGrid" class="mt-8 grid md:grid-cols-3 gap-5"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ПОСЛУГИ (без цін) ===================== -->
+    <section id="services" class="py-16">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Послуги</h2>
+        <p class="mt-2 text-ink/70 max-w-2xl">Вартість кожної послуги лікар називає під час консультації, після огляду й аналізу діагностики.</p>
+        <div id="svcTabs" role="tablist" class="mt-6 flex flex-wrap gap-2" aria-label="Категорії послуг"></div>
+        <div id="svcOut" class="mt-6 space-y-8" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ЛОКАЦІЇ ===================== -->
+    <section id="locations" class="py-16 bg-mint">
+      <div class="max-w-5xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Де приймає лікар</h2>
+        <div id="locTabs" role="tablist" class="mt-6 flex flex-wrap gap-2" aria-label="Міста прийому"></div>
+        <div id="locOut" class="card mt-5 overflow-hidden hover:!translate-y-0" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===================== FACEBOOK-СТРІЧКА ===================== -->
+    <section id="news" class="py-16">
+      <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h2 class="text-3xl font-extrabold">Новини та корисні матеріали</h2>
+          <p class="mt-3 text-ink/75">Останні публікації лікаря про лікування суглобів, реабілітацію та поради пацієнтам. Стрічка підтягується зі сторінки у Facebook.</p>
+          <a id="fbLink" class="btn ghost mt-6" href="#" target="_blank" rel="noopener">Відкрити сторінку у Facebook</a>
+        </div>
+        <div id="fbHost" class="card min-h-[200px] p-2 grid place-items-center text-center text-sm text-ink/60 overflow-hidden hover:!translate-y-0">Стрічка завантажується…</div>
+      </div>
+    </section>
+
+    <!-- ===================== ЧАСТІ ЗАПИТАННЯ ===================== -->
+    <section id="faq" class="py-16 bg-mint">
+      <div class="max-w-3xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Часті запитання</h2>
+        <div class="mt-6 divide-y divide-[#dcebe6] border-y border-[#dcebe6]">
+          <details><summary>Чи потрібне електронне направлення?</summary><p class="pb-4 text-ink/80">Для платного прийому направлення не потрібне. Для лікування за програмою медичних гарантій потрібне направлення від сімейного лікаря. [Уточніть умови вашого закладу.]</p></details>
+          <details><summary>Скільки триває відновлення після артроскопії коліна?</summary><p class="pb-4 text-ink/80">Ходити з милицями зазвичай починають у день операції чи наступного дня. Повсякденні навантаження повертаються за 2–6 тижнів, спорт після пластики зв'язки через 6–9 місяців. Строки залежать від виду втручання.</p></details>
+          <details><summary>Чи потрібно робити МРТ до першої консультації?</summary><p class="pb-4 text-ink/80">Не обов'язково. Лікар спочатку оглядає суглоб і сам призначає потрібне обстеження. Якщо МРТ або рентген уже є, візьміть знімки на диску й описи.</p></details>
+          <details><summary>Як проходить запис на операцію у Львові?</summary><p class="pb-4 text-ink/80">Після консультації й обстеження ми узгоджуємо дату, ви проходите передопераційні аналізи та огляд анестезіолога. Госпіталізація відбувається в день операції або напередодні.</p></details>
+          <details><summary>Чи можна оперуватися, якщо я живу в Яворові чи Судовій Вишні?</summary><p class="pb-4 text-ink/80">Так. Первинну консультацію та контроль після операції можна пройти в найближчому місті, а саме втручання проводять у [назва стаціонару, Львів].</p></details>
+          <details><summary>Чи завжди потрібна операція?</summary><p class="pb-4 text-ink/80">Ні. Багато станів лікують консервативно: ін'єкціями, реабілітацією, корекцією навантаження. Операцію пропонують, коли від неї буде реальна користь.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ЗАПИС ЗА ТЕЛЕФОНОМ ===================== -->
+    <section id="book" class="py-16 bg-gradient-to-br from-brand to-brand2 text-white text-center">
+      <div class="max-w-2xl mx-auto px-4">
+        <h2 class="text-3xl font-extrabold">Запис на прийом</h2>
+        <p class="mt-2 text-white/85">Зателефонуйте, і адміністратор підбере зручне місто та час.</p>
+        <a href="tel:+380000000000" class="fh block mt-6 text-3xl sm:text-5xl font-extrabold hover:opacity-90 transition-opacity">+38 (0XX) XXX-XX-XX</a>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+          <a class="btn cta" href="tel:+380000000000">Зателефонувати</a>
+          <a class="btn light" href="https://wa.me/380000000000" target="_blank" rel="noopener">Консультація у WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-8 text-sm text-center text-ink/70">
+    <p>© 2026 Кужда Юрій Тимофійович, ортопед-травматолог. Інформація на сайті не замінює очної консультації.</p>
+  </footer>
+
+  <!-- ===================== LIGHTBOX (як Fancybox) ===================== -->
+  <dialog id="lightbox" class="lb" aria-label="Перегляд документа">
+    <div id="lbWrap" class="w-full h-full grid place-items-center p-4 relative select-none">
+      <button type="button" id="lbClose" class="absolute top-4 right-4 w-12 h-12 rounded-full bg-white/10 text-white text-2xl hover:bg-white/25 transition-all" aria-label="Закрити">×</button>
+      <button type="button" id="lbPrev" class="absolute left-3 sm:left-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 text-white text-2xl hover:bg-white/25 transition-all" aria-label="Попередній">‹</button>
+      <button type="button" id="lbNext" class="absolute right-3 sm:right-8 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/10 text-white text-2xl hover:bg-white/25 transition-all" aria-label="Наступний">›</button>
+      <div class="flex flex-col items-center gap-4 max-h-full">
+        <div id="lbStage" class="aspect-[3/4] w-[min(78vw,26rem)] max-h-[76vh] rounded-xl shadow-2xl overflow-hidden"></div>
+        <p id="lbCap" class="text-white/90 text-sm" aria-live="polite"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <script>
+  (() => {
+    'use strict';
+
+    /* ============ Утиліти ============ */
+    const $  = (sel, root = document) => root.querySelector(sel);
+    const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ============ ДАНІ (замініть на реальні) ============ */
+    const TEL = 'tel:+380000000000';
+    const FB_PAGE_URL = 'https://www.facebook.com/[назва-сторінки]';   // ← вставте адресу СТОРІНКИ лікаря (Page), не особистого профілю
+
+    const ICONS = {   // stroke = currentColor
+      knee:     '<path d="M9 3v6c0 2-1 3-1 5v7M15 3v5c0 2 1 3 1 5v8"/><circle cx="12" cy="12" r="3.200"/>',
+      ligament: '<path d="M7 4c0 5 10 6 10 11v5M17 4c0 5-10 6-10 11v5"/><path d="M5 4h4M15 4h4M5 20h4M15 20h4"/>',
+      shoulder: '<circle cx="15" cy="8" r="3.500"/><path d="M4 21c0-6 3-9 7-9l1.500-.5M10 21v-5"/><path d="M18 12c2 1 3 3 3 6"/>',
+      bone:     '<path d="M6 4a2.200 2.200 0 1 0-2 3l11 11a2.200 2.200 0 1 0 3 2 2.200 2.200 0 1 0 2-3L8 6a2.200 2.200 0 0 0-2-2z"/><path d="M10 10l2 2M13 7l2 2"/>',
+      implant:  '<circle cx="9" cy="6" r="3.200"/><path d="M11.500 8.500L17 14l-2 2-5.500-5.500M15 16l4 4M5 21c0-3 1.500-5 3.500-6"/>',
+      syringe:  '<path d="M14 4l6 6M15.500 5.500l-8 8-3 5 1.500 1.500 5-3 8-8M11 9l4 4M4 20l-1.500 1.500"/>'
+    };
+    const icon = (key, size = 26) =>
+      `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[key]}</svg>`;
+
+    const DIRECTIONS = [
+      { title: 'Артроскопія колінного суглоба', icon: 'knee', cats: ['knee'],
+        text: 'Резекція або шов меніска, видалення вільних тіл, санація хряща.',
+        facts: [['Операція', '40–60 хв'], ['Стаціонар', '1 день']] },
+      { title: 'Пластика передньої хрестоподібної зв\'язки (ПХЗ)', icon: 'ligament', cats: ['knee', 'sport'],
+        text: 'Відновлення стабільності коліна власним сухожилком, повернення до спорту.',
+        facts: [['Операція', '60–90 хв'], ['Повернення до спорту', '6–9 міс.']] },
+      { title: 'Артроскопія плечового суглоба', icon: 'shoulder', cats: ['shoulder', 'sport'],
+        text: 'Нестабільність, імпінджмент, розриви ротаторної манжети.',
+        facts: [['Операція', '60–120 хв'], ['Стаціонар', '1 день']] },
+      { title: 'Лікування переломів та металоостеосинтез', icon: 'bone', cats: ['sport'],
+        text: 'Фіксація пластинами, штифтами й гвинтами з можливістю раннього навантаження.',
+        facts: [['Операція', '60–120 хв'], ['Стаціонар', '2–4 дні']] },
+      { title: 'Ендопротезування кульшового та колінного суглобів', icon: 'implant', cats: ['knee'],
+        text: 'Заміна суглоба при вираженому артрозі, коли консервативне лікування не допомагає.',
+        facts: [['Операція', '60–90 хв'], ['Стаціонар', '3–5 днів']] },
+      { title: 'Внутрішньосуглобові ін\'єкції PRP / гіалуронової кислоти', icon: 'syringe', cats: ['cons', 'knee', 'shoulder'],
+        text: 'Зменшення болю при артрозі та тендинопатіях без операції.',
+        facts: [['Процедура', '20–30 хв'], ['Госпіталізація', 'не потрібна']] }
+    ];
+    const DIRECTION_TABS = [['all', 'Усі напрямки'], ['knee', 'Колінний суглоб'], ['shoulder', 'Плечовий суглоб'], ['sport', 'Спортивні травми'], ['cons', 'Консервативне лікування']];
+
+    const COMPARE = [
+      ['Розмір розрізу',        '2–3 проколи по 5–8 мм',              '8–15 см і більше'],
+      ['Перебування в клініці', '1–2 дні, часто в день операції',     '4–7 днів'],
+      ['Повернення до ходьби',  'У день операції або наступного дня', 'Через 2–4 дні'],
+      ['Косметичний шрам',      'Майже непомітні точки',              'Помітний рубець']
+    ];
+
+    const REVIEWS = [
+      { name: 'Андрій К.', place: 'Артроскопія меніска, м. Яворів', text: 'Після консультації мені чітко пояснили, що саме пошкоджено і чому потрібна операція. Наступного дня вже ходив, шви зняли за два тижні.' },
+      { name: 'Ірина М.', place: 'Пластика ПХЗ, м. Львів', text: 'Боялася операції після розриву зв\'язки на тренуванні. Усе розписали по етапах, реабілітацію контролювали на кожному огляді.' },
+      { name: 'Василь Р.', place: 'Біль у плечі, м. Судова Вишня', text: 'Обійшлося без операції: ін\'єкції та вправи. Було приємно, що лікар не пропонував зайвого й пояснив, коли операція справді потрібна.' }
+    ];
+
+    const PREP = {
+      acute:   { name: 'Гостра травма / Свіжий перелом',
+                 list: ['Рентген-знімки (диск або фото)', 'Паспорт і РНОКПП', 'Перелік ліків, які приймаєте, і алергій', 'Зручний одяг, який легко зняти з травмованої ділянки', 'Не їжте, якщо лікар вже говорив про можливу операцію'] },
+      chronic: { name: 'Хронічний біль у суглобі',
+                 list: ['МРТ на диску з описом (якщо робили)', 'Рентген суглоба в стоячому положенні', 'Попередні виписки та результати лікування', 'Нотатки: коли болить, що посилює біль', 'Список ліків та алергій'] },
+      surgery: { name: 'Консультація щодо операції / артроскопії',
+                 list: ['МРТ на диску (не старше 6 місяців)', 'Усі наявні рентгени й описи УЗД', 'Виписки з попередніх госпіталізацій', 'Загальні аналізи й ЕКГ, якщо вже є', 'Список постійних ліків, особливо розріджувачів крові'] },
+      control: { name: 'Контроль після операції',
+                 list: ['Виписка з операції', 'Протокол реабілітації, якщо видавали', 'Свіжі знімки (якщо призначали)', 'Нотатки про біль, набряк і рухи в суглобі', 'Зручний одяг для огляду'] }
+    };
+
+    const SERVICES = [
+      ['Консультації', 'Первинна консультація', 'Огляд, аналіз МРТ і рентгену, діагноз та план лікування.'],
+      ['Консультації', 'Повторна консультація', 'Оцінка результатів лікування, корекція плану.'],
+      ['Консультації', 'Контроль після операції', 'Огляд, зняття швів, рекомендації з реабілітації.'],
+      ['Ін\'єкції', 'Внутрішньосуглобова блокада', 'Швидко зменшує гострий біль і набряк.'],
+      ['Ін\'єкції', 'PRP-терапія', 'Плазма з вашої крові для відновлення тканин суглоба.'],
+      ['Ін\'єкції', 'Гіалуронова кислота', 'Покращує ковзання в суглобі при артрозі.'],
+      ['Операції', 'Діагностична артроскопія', 'Огляд суглоба зсередини та уточнення діагнозу.'],
+      ['Операції', 'Артроскопія з резекцією або швом меніска', 'Малоінвазивне лікування розриву меніска.'],
+      ['Операції', 'Пластика ПХЗ', 'Відновлення зв\'язки власним сухожилком.']
+    ];
+
+    const LOCATIONS = [
+      { city: 'Львів', name: '[Назва медцентру]', address: '[вул. Адреса, XX, Львів]', days: '[Пн, Ср, Пт]', hours: '[14:00–19:00]',
+        how: '[Орієнтир: біля зупинки, паркінг у дворі, поверх і кабінет]' },
+      { city: 'Судова Вишня', name: '[Назва закладу]', address: '[вул. Адреса, XX, Судова Вишня]', days: '[Вівторок]', hours: '[10:00–15:00]',
+        how: '[Орієнтир: поруч із центральною площею, 2 поверх]' },
+      { city: 'Яворів', name: '[Назва закладу]', address: '[вул. Адреса, XX, Яворів]', days: '[Четвер]', hours: '[10:00–15:00]',
+        how: '[Орієнтир: навпроти автостанції, вхід з двору]' }
+    ];
+
+    // src — шлях до скану (наприклад 'img/diploma.jpg'); поки порожньо, показується макет
+    const DOCS = [
+      { title: 'Диплом лікаря', src: '' },
+      { title: 'Інтернатура', src: '' },
+      { title: 'Сертифікат з артроскопії', src: '' },
+      { title: 'Сертифікат з ендопротезування', src: '' },
+      { title: 'Свідоцтво про категорію', src: '' }
+    ];
+
+    /* ============ Універсальні таби ============ */
+    function initTabs(host, items, onSelect, first = 0) {
+      host.innerHTML = items.map(([key, label]) =>
+        `<button type="button" role="tab" class="tab" data-key="${esc(key)}" aria-selected="false">${esc(label)}</button>`).join('');
+
+      const select = (key) => {
+        $$('.tab', host).forEach((b) => b.setAttribute('aria-selected', b.dataset.key === key));
+        onSelect(key);
+      };
+      host.addEventListener('click', (e) => {
+        const btn = e.target.closest('.tab');
+        if (btn) select(btn.dataset.key);
+      });
+      host.addEventListener('keydown', (e) => {   // навігація стрілками
+        if (!['ArrowRight', 'ArrowLeft'].includes(e.key)) return;
+        const tabs = $$('.tab', host);
+        const i = tabs.indexOf(document.activeElement);
+        if (i < 0) return;
+        const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        next.focus();
+        next.click();
+      });
+      if (first !== null) select(items[first][0]);
+    }
+
+    /* ============ Напрямки ============ */
+    const phoneIcon = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>';
+
+    initTabs($('#dirTabs'), DIRECTION_TABS, (cat) => {
+      $('#dirGrid').innerHTML = DIRECTIONS
+        .filter((d) => cat === 'all' || d.cats.includes(cat))
+        .map((d) => `
+          <article class="dir">
+            <div class="absolute -right-6 -top-6 text-brand opacity-[.07] pointer-events-none">${icon(d.icon, 150)}</div>
+            <div class="dir-tile relative w-14 h-14 rounded-2xl bg-gradient-to-br from-brand to-brand2 text-white grid place-items-center shadow-lg shadow-brand/30">${icon(d.icon, 28)}</div>
+            <h3 class="relative mt-5 text-xl font-bold leading-snug">${esc(d.title)}</h3>
+            <p class="relative mt-2 text-sm text-ink/75">${esc(d.text)}</p>
+            <div class="relative mt-5 grid grid-cols-2 gap-2">
+              ${d.facts.map(([label, value]) => `<div class="rounded-xl bg-mint p-3"><div class="text-xs text-ink/60">${esc(label)}</div><div class="font-bold text-brand text-sm mt-0.5">${esc(value)}</div></div>`).join('')}
+            </div>
+            <a href="${TEL}" class="relative mt-auto pt-5 inline-flex items-center gap-2 font-bold text-brand hover:text-cta2 transition-colors">${phoneIcon} Записатися за телефоном</a>
+          </article>`).join('');
+    });
+
+    /* ============ Порівняння ============ */
+    const cmpRow = (label, value, strong) =>
+      `<div class="py-3"><dt class="text-xs text-ink/60">${esc(label)}</dt><dd class="${strong ? 'font-bold text-brand' : 'font-semibold text-ink/70'}">${esc(value)}</dd></div>`;
+    $('#cmpA').innerHTML = COMPARE.map((r) => cmpRow(r[0], r[1], true)).join('');
+    $('#cmpB').innerHTML = COMPARE.map((r) => cmpRow(r[0], r[2], false)).join('');
+
+    /* ============ Відгуки ============ */
+    $('#reviewGrid').innerHTML = REVIEWS.map((r) => `
+      <figure class="card p-6 flex flex-col">
+        <div class="text-cta tracking-widest" aria-label="5 з 5">★★★★★</div>
+        <blockquote class="mt-3 text-ink/85 flex-1">«${esc(r.text)}»</blockquote>
+        <figcaption class="mt-5 flex items-center gap-3">
+          <span class="w-10 h-10 rounded-full bg-brand text-white grid place-items-center font-bold">${esc(r.name[0])}</span>
+          <span class="text-sm"><b class="block">${esc(r.name)}</b><span class="text-ink/65">${esc(r.place)}</span></span>
+        </figcaption>
+      </figure>`).join('');
+
+    /* ============ Сертифікати: свайпер ============ */
+    // Макет документа або реальний скан
+    const docFace = (d) => d.src
+      ? `<img src="${esc(d.src)}" alt="${esc(d.title)}" class="w-full h-full object-cover">`
+      : `<div class="doc"><div>
+           <svg class="mx-auto text-brand mb-3" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.500" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.500L7.500 21l4.500-2.500 4.500 2.500L15 13.500"/></svg>
+           <b class="fh text-brand block leading-snug">${esc(d.title)}</b>
+           <span class="text-xs text-ink/55 mt-1 block">[місце для скану]</span></div></div>`;
+
+    const track = $('#docTrack');
+    track.innerHTML = DOCS.map((d, i) =>
+      `<button type="button" class="card snap-start shrink-0 w-44 sm:w-48 aspect-[3/4] overflow-hidden !rounded-xl p-0" data-doc="${i}" aria-label="Відкрити: ${esc(d.title)}">${docFace(d)}</button>`).join('');
+
+    const step = () => (track.firstElementChild?.offsetWidth || 180) + 16;
+    const slide = (dir) => {
+      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      const atStart = track.scrollLeft <= 4;
+      if (dir > 0 && atEnd) track.scrollTo({ left: 0 });
+      else if (dir < 0 && atStart) track.scrollTo({ left: track.scrollWidth });
+      else track.scrollBy({ left: dir * step() });
+    };
+    $('#docNext').addEventListener('click', () => slide(1));
+    $('#docPrev').addEventListener('click', () => slide(-1));
+
+    let paused = false;                                   // автопрокрутка, пауза при наведенні / фокусі / дотику
+    ['mouseenter', 'focusin', 'touchstart'].forEach((ev) => track.addEventListener(ev, () => { paused = true; }, { passive: true }));
+    ['mouseleave', 'focusout', 'touchend'].forEach((ev) => track.addEventListener(ev, () => { paused = false; }));
+    if (!reduceMotion) setInterval(() => { if (!paused && !document.hidden) slide(1); }, 2600);
+
+    /* ============ Lightbox ============ */
+    const lb = $('#lightbox'), stage = $('#lbStage');
+    let current = 0, startX = 0;
+
+    function showDoc(i) {
+      current = (i + DOCS.length) % DOCS.length;
+      stage.innerHTML = docFace(DOCS[current]);
+      stage.classList.remove('pop'); void stage.offsetWidth; stage.classList.add('pop');   // перезапуск анімації
+      $('#lbCap').textContent = `${DOCS[current].title} · ${current + 1} / ${DOCS.length}`;
+    }
+    track.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-doc]');
+      if (b) { showDoc(+b.dataset.doc); lb.showModal(); }
+    });
+    $('#lbPrev').addEventListener('click', () => showDoc(current - 1));
+    $('#lbNext').addEventListener('click', () => showDoc(current + 1));
+    $('#lbClose').addEventListener('click', () => lb.close());
+    $('#lbWrap').addEventListener('click', (e) => { if (e.target.id === 'lbWrap') lb.close(); });
+    lb.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') showDoc(current - 1);
+      if (e.key === 'ArrowRight') showDoc(current + 1);
+    });
+    lb.addEventListener('pointerdown', (e) => { startX = e.clientX; });
+    lb.addEventListener('pointerup', (e) => {                // свайп пальцем
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 60) showDoc(current + (dx < 0 ? 1 : -1));
+    });
+
+    /* ============ Підготовка до прийому ============ */
+    initTabs($('#prepTabs'), Object.entries(PREP).map(([k, v]) => [k, v.name]), (key) => {
+      $('#prepOut').innerHTML = `<p class="font-bold text-brand">Що взяти з собою</p>
+        <ul class="mt-3 space-y-2">${PREP[key].list.map((i) => `<li class="flex gap-2"><span class="text-brand font-bold" aria-hidden="true">✓</span>${esc(i)}</li>`).join('')}</ul>`;
+    }, null);
+
+    /* ============ Послуги (без цін) ============ */
+    const svcCats = [...new Set(SERVICES.map((s) => s[0]))];
+    initTabs($('#svcTabs'), [['Усі', 'Усі послуги'], ...svcCats.map((c) => [c, c])], (cat) => {
+      $('#svcOut').innerHTML = svcCats.filter((c) => cat === 'Усі' || c === cat).map((c) => `
+        <div>
+          <h3 class="flex items-center gap-2 text-xl font-extrabold"><span class="w-2.5 h-2.5 rounded-full bg-brand2"></span>${esc(c)}</h3>
+          <div class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            ${SERVICES.filter((s) => s[0] === c).map((s) => `
+              <article class="card p-5">
+                <b class="block">${esc(s[1])}</b>
+                <p class="mt-1 text-sm text-ink/70">${esc(s[2])}</p>
+              </article>`).join('')}
+          </div>
+        </div>`).join('');
+    });
+
+    /* ============ Локації ============ */
+    const mapsUrl = (l) => 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(`${l.city} ${l.name} ${l.address}`);
+
+    initTabs($('#locTabs'), LOCATIONS.map((l) => [l.city, 'м. ' + l.city]), (city) => {
+      const l = LOCATIONS.find((x) => x.city === city);
+      $('#locOut').innerHTML = `
+        <div class="grid md:grid-cols-2">
+          <div class="p-6 md:p-8">
+            <h3 class="text-2xl font-extrabold">${esc(l.name)}</h3>
+            <dl class="mt-4 space-y-3 text-sm">
+              <div><dt class="text-ink/60">Адреса</dt><dd class="font-semibold">${esc(l.address)}</dd></div>
+              <div><dt class="text-ink/60">Дні прийому</dt><dd class="font-semibold">${esc(l.days)}</dd></div>
+              <div><dt class="text-ink/60">Графік</dt><dd class="font-semibold">${esc(l.hours)}</dd></div>
+              <div><dt class="text-ink/60">Як дістатися</dt><dd>${esc(l.how)}</dd></div>
+            </dl>
+            <a href="${TEL}" class="btn cta mt-6">${phoneIcon} Записатися за телефоном</a>
+          </div>
+          <a href="${mapsUrl(l)}" target="_blank" rel="noopener" aria-label="Відкрити маршрут у Google Maps: ${esc(l.city)}"
+             class="mapbg relative min-h-[240px] grid place-items-center group">
+            <span class="absolute inset-0 bg-gradient-to-tr from-brand/10 to-transparent" aria-hidden="true"></span>
+            <svg class="relative text-brand drop-shadow-lg group-hover:-translate-y-1 transition-all duration-300" width="56" height="56" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.200 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7zm0 9.500A2.500 2.500 0 1 1 12 6.500a2.500 2.500 0 0 1 0 5z"/></svg>
+            <span class="glass absolute bottom-4 left-4 right-4 rounded-xl px-4 py-3 text-sm font-bold text-brand text-center">Відкрити маршрут у Google Maps</span>
+          </a>
+        </div>`;
+    });
+
+    /* ============ Facebook-стрічка (ліниве завантаження) ============ */
+    // Page Plugin працює лише для публічної СТОРІНКИ (Page). Підвантажується, коли блок наближається до екрана.
+    (function initFacebook() {
+      const host = $('#fbHost');
+      $('#fbLink').href = FB_PAGE_URL;
+      if (FB_PAGE_URL.includes('[')) {
+        host.innerHTML = '<p class="p-6">Вкажіть адресу сторінки Facebook у константі <b>FB_PAGE_URL</b>, і тут з\'явиться стрічка публікацій.</p>';
+        return;
+      }
+      new IntersectionObserver(([entry], obs) => {
+        if (!entry.isIntersecting) return;
+        obs.disconnect();
+        const src = 'https://www.facebook.com/plugins/page.php?href=' + encodeURIComponent(FB_PAGE_URL) +
+          '&tabs=timeline&width=500&height=640&small_header=true&adapt_container_width=true&hide_cover=true&show_facepile=false';
+        host.innerHTML = `<iframe title="Публікації у Facebook" src="${src}" width="500" height="640" loading="lazy" style="border:0;max-width:100%" allow="encrypted-media"></iframe>`;
+      }, { rootMargin: '300px' }).observe(host);
+    })();
+
+    /* ============ Мобільне меню ============ */
+    const burger = $('#burger'), mobileNav = $('#mnav');
+    burger.addEventListener('click', () => {
+      const hidden = mobileNav.classList.toggle('hidden');
+      burger.setAttribute('aria-expanded', String(!hidden));
+    });
+    mobileNav.addEventListener('click', (e) => {
+      if (e.target.closest('a')) { mobileNav.classList.add('hidden'); burger.setAttribute('aria-expanded', 'false'); }
+    });
+  })();
+  </script>
+</body>
+</html>
