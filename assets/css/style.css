@@ -1,0 +1,114 @@
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { font-family: Inter, sans-serif; color: #132A24; }
+h1, h2, h3, .fh { font-family: Manrope, sans-serif; }
+:focus-visible { outline: 3px solid #D97706; outline-offset: 2px; }
+body:has(dialog[open]) { overflow: hidden; }
+.noscroll { scrollbar-width: none; }
+.noscroll::-webkit-scrollbar { display: none; }
+
+/* ---------- Активний пункт меню з підкресленням ---------- */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0.75rem;
+  right: 0.75rem;
+  bottom: 0.15rem;
+  height: 2.5px;
+  border-radius: 9999px;
+  background: #0F766E;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+.nav-link.active { color: #0F766E; font-weight: 700; }
+.nav-link.active::after { transform: scaleX(1); }
+.mnav-link.active { background: #E6F4F0; color: #0F766E; font-weight: 700; }
+
+/* ---------- Кнопки ---------- */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px;
+       padding: .75rem 1.4rem; border-radius: .875rem; font-weight: 700; transition: all .3s; }
+.cta   { background: #D97706; color: #fff; box-shadow: 0 6px 16px -6px rgba(217, 119, 6, .6); }
+.cta:hover { background: #B45309; transform: translateY(-2px); }
+.ghost { border: 2px solid #0F766E; color: #0F766E; background: #fff; }
+.ghost:hover { background: #0F766E; color: #fff; }
+.light { background: #fff; color: #0F766E; }
+.light:hover { background: #E6F4F0; transform: translateY(-2px); }
+
+/* ---------- Таби, картки ---------- */
+.tab { padding: .6rem 1.1rem; border-radius: 9999px; border: 1px solid #cfe3dd; background: #fff;
+       font-weight: 600; font-size: .9rem; min-height: 44px; transition: all .3s; }
+.tab:hover { border-color: #0F766E; }
+.tab[aria-selected=true] { background: #0F766E; color: #fff; border-color: #0F766E; box-shadow: 0 6px 14px -6px rgba(15, 118, 110, .6); }
+
+.card { background: #fff; border: 1px solid #dcebe6; border-radius: 1.25rem;
+        box-shadow: 0 1px 2px rgba(19, 42, 36, .05), 0 4px 12px -4px rgba(19, 42, 36, .06); transition: all .3s; }
+.card:hover { transform: translateY(-4px); box-shadow: 0 20px 40px -16px rgba(15, 118, 110, .35); }
+.glass { background: rgba(255, 255, 255, .75); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, .8); }
+.mapbg { background-color: #E6F4F0;
+         background-image: linear-gradient(#cfe3dd 1px, transparent 1px), linear-gradient(90deg, #cfe3dd 1px, transparent 1px);
+         background-size: 28px 28px; }
+
+/* ---------- Картки напрямків ---------- */
+.dir { position: relative; overflow: hidden; display: flex; flex-direction: column; background: #fff;
+       border: 1px solid #dcebe6; border-radius: 1.5rem; padding: 1.5rem; transition: all .3s;
+       box-shadow: 0 1px 2px rgba(19, 42, 36, .05), 0 8px 20px -12px rgba(19, 42, 36, .12); }
+.dir::before { content: ""; position: absolute; left: 0; top: 0; height: 4px; width: 0;
+               background: linear-gradient(90deg, #0F766E, #34d399); transition: width .4s; }
+.dir:hover { transform: translateY(-4px); border-color: #99d5c9; box-shadow: 0 24px 48px -20px rgba(15, 118, 110, .4); }
+.dir:hover::before { width: 100%; }
+.dir:hover .dir-tile { transform: rotate(-6deg) scale(1.06); }
+.dir-tile { transition: transform .3s; }
+
+/* ---------- Hero-анімації ---------- */
+@keyframes floaty  { 0%, 100% { transform: translate3d(0, 0, 0); } 50% { transform: translate3d(24px, -28px, 0); } }
+@keyframes ring    { 0% { transform: scale(.9); opacity: .55; } 100% { transform: scale(1.4); opacity: 0; } }
+@keyframes shimmer { to { background-position: 200% center; } }
+@keyframes pulse   { from { stroke-dashoffset: .18; } to { stroke-dashoffset: -1; } }
+@keyframes bob     { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.blob { animation: floaty 9s ease-in-out infinite; }
+.blob.b2 { animation-duration: 12s; animation-direction: reverse; }
+.ring { position: absolute; inset: 0; border-radius: 2rem; border: 2px solid #0D9488; animation: ring 4s ease-out infinite; }
+.ring:nth-child(2) { animation-delay: 1.3s; }
+.ring:nth-child(3) { animation-delay: 2.6s; }
+.shine { background: linear-gradient(90deg, #0F766E, #047857, #0F766E); background-size: 200% auto;
+         -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 5s linear infinite; }
+.portrait { animation: bob 6s ease-in-out infinite; }
+.ecg-run { stroke-dasharray: .18 1.2; animation: pulse 3.5s linear infinite; }
+
+/* ---------- Сертифікати ---------- */
+.doc { width: 100%; height: 100%; display: grid; place-items: center; text-align: center; padding: 1.25rem;
+       background: linear-gradient(160deg, #fff, #E6F4F0); border: 2px solid #cfe3dd; border-radius: .75rem;
+       box-shadow: inset 0 0 0 6px #fff, inset 0 0 0 7px #0D9488; }
+@keyframes pop { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: scale(1); } }
+.pop { animation: pop .35s ease-out; }
+dialog.lb { max-width: none; max-height: none; width: 100%; height: 100%; padding: 0; border: 0; background: rgba(8, 24, 20, .92); backdrop-filter: blur(6px); }
+dialog.lb::backdrop { background: transparent; }
+
+/* ---------- FAQ ---------- */
+details summary { cursor: pointer; min-height: 52px; display: flex; align-items: center; font-weight: 600; list-style: none; }
+details summary::after { content: "+"; margin-left: auto; color: #0F766E; font-size: 1.5rem; }
+details[open] summary::after { content: "–"; }
+
+/* ---------- Розумна шапка та мобільні тапи ---------- */
+#siteHeader.is-hidden { transform: translateY(-100%); }
+#docTrack [data-doc], #docPrev, #docNext, #revPrev, #revNext, #lbPrev, #lbNext, #lbClose, #backToTop {
+  touch-action: manipulation;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+ 
+
+.tab {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+@media (max-width: 639px) {
+  .tab {
+    padding: 0.55rem 0.95rem;
+    font-size: 0.85rem;
+  }
+}
